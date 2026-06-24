@@ -1,0 +1,21 @@
+# Thư viện phục vụ huấn luyện và RAG cho dự án Legal AI Assistant
+
+# Cơ bản & Tiện ích
+numpy>=1.22.0
+pandas>=1.4.0
+tqdm>=4.64.0
+huggingface_hub>=0.20.0
+
+# Truy xuất thông tin (RAG Stage 1 & 2)
+rank_bm25>=0.2.2
+sentence-transformers>=2.2.2
+faiss-cpu>=1.7.4
+
+# Học sâu & Huấn luyện (Stage 3)
+# Lưu ý: PyTorch nên được cài đặt kèm CUDA tương ứng bằng conda hoặc pip riêng để tận dụng GPU.
+accelerate>=0.25.0
+transformers>=4.36.0
+peft>=0.7.1
+trl>=0.7.4
+bitsandbytes>=0.41.0
+scipy>=1.10.0

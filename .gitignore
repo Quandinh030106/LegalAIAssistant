@@ -1,0 +1,22 @@
+# Loại bỏ thư mục tài liệu thô
+Tổng quan R2AI/
+.tempmediaStorage/
+
+# Loại bỏ các file test câu hỏi đầu vào
+R2AIStage1DTest.json
+R2AIStage1Test.json
+R2AIStage1DATA.json
+
+# Loại bỏ dữ liệu huấn luyện cục bộ (sẽ được tải từ Kaggle)
+data/ALQAC/
+
+# Loại bỏ các checkpoint kết quả huấn luyện local
+results/
+test_out/
+
+# Loại bỏ file tạm và cache của python/PyTorch
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.DS_Store
